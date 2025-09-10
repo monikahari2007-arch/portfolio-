@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monika's Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f4f4f9; color: #333; }
+
+    /* Header */
+    header {
+      background: linear-gradient(120deg, #6a11cb, #2575fc);
+      color: white; text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 { font-size: 2.5em; }
+    header p { margin-top: 10px; font-size: 1.2em; }
+
+    /* Sections */
+    section { padding: 40px 20px; max-width: 900px; margin: auto; }
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 15px;
+      border-bottom: 3px solid #2575fc;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    p, li { font-size: 1.1em; line-height: 1.6; }
+
+    /* Skills */
+    .skills ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
+    .skills li {
+      background: #2575fc; color: white; padding: 10px 15px;
+      border-radius: 20px; font-size: 0.9em;
+    }
+
+    /* Projects */
+    .project {
+      background: white; padding: 20px; margin: 15px 0;
+      border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .project:hover { transform: scale(1.02); }
+
+    /* Contact */
+    a { color: #2575fc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Footer */
+    footer {
+      background: #333; color: white; text-align: center;
+      padding: 15px; margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Monika P</h1>
+    <p>Aspiring Web Developer | Learner | Creator</p>
+  </header>
+
+  <!-- About -->
+  <section>
+    <h2>About Me</h2>
+    <p>Hello! 👋 I’m Monika, passionate about coding, design, and creating beautiful projects. 
+    I love learning new technologies and building useful applications.</p>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML & CSS</li>
+      <li>Java</li>
+      <li>Python</li>
+      <li>Git & GitHub</li>
+      <li>Responsive Design</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section>
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Portfolio Website</h3>
+      <p>This personal portfolio site, designed to showcase my skills and projects.</p>
+    </div>
+    <div class="project">
+      <h3>Java App</h3>
+      <p>Console-based programs and applications using Java.</p>
+    </div>
+    <div class="project">
+      <h3>Python Scripts</h3>
+      <p>Simple Python scripts for automation and learning.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section>
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:monikahari2007@gmail.com">monikahari2007@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/your-username" target="_blank">github.com/your-username</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Monika | Made with ❤️</p>
+  </footer>
+
+</body>
+</html>
